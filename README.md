@@ -44,7 +44,7 @@ Detailed research documents are in [`research/`](./research/):
 ## Background
 
 This research builds on practical experience building:
-- Scalable causal inference platforms for geo experimentation
+- Scalable causal inference platforms
 - Marketing Mix Modeling (MMM) frameworks
 - Multi-Touch Attribution (MTA) systems
 - AI-powered analytics platforms (100+ users)
