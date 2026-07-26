@@ -8,7 +8,7 @@ This project studies how to measure those effects with first-party data, increme
 
 ## Key Findings
 
-- **ChatGPT Ads** now supports self-serve campaign management, CPM and CPC buying, Pixel measurement, and a Conversions API. Advertisers receive aggregate performance reporting, not users' private conversations.
+- **ChatGPT Ads** now supports self-serve campaign management, CPM and CPC buying, Pixel measurement, a Conversions API, and supported U.S. state, city, DMA, and ZIP campaign targeting. This makes a ChatGPT-only geo test possible in principle; advertisers still receive aggregate performance reporting, not users' private conversations.
 - **Google AI Overviews** can contain ads from existing Search, Shopping, and Performance Max campaigns, but Google does not currently provide AI Overview-specific segmented reporting.
 - **Amazon Sponsored Prompts** offers the most complete closed-loop reporting of the major AI-native ad formats, including prompt-level impressions, clicks, spend, sales, ACOS, ROAS, and seven-day orders.
 - **Perplexity** ended its advertising experiment in 2026 and is currently more relevant as an earned-visibility and referral source than as a scalable paid channel.
@@ -38,6 +38,7 @@ The project separates three signals that are often incorrectly combined:
 
 | Document | Purpose |
 |---|---|
+| [Decision-Oriented Product Brief](./research/Decision_Oriented_Product_Brief.md) | Customer problems, platform data, competitors, product options, MVP decision, and implementation specification |
 | [Industry Landscape and Research](./research/AI_Ads_Measurement_Deep_Research_2026-07.md) | Platform progress, current measurement capabilities, evidence, and product opportunities |
 | [Measurement Methods](./research/Measurement_Methods.md) | Attribution, incrementality, MMM, proxy metrics, and method selection |
 | [Data Architecture](./research/Data_Architecture.md) | Event model, data-quality controls, reconciliation, and privacy principles |

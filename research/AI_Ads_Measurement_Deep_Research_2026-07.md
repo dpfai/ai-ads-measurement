@@ -109,7 +109,9 @@ In May 2026, OpenAI announced beta self-serve Ads Manager, CPM and CPC buying, P
 
 Ad selection primarily uses conversational context and intent. Advertiser-supplied context hints guide matching but are not exact-match keywords. OpenAI describes a relevance-weighted second-price auction.
 
-**Measurement assessment:** Click-through performance measurement is viable. The remaining gaps are view-through impact, cross-device behavior, independent verification, brand lift, and causal incrementality.
+Ads Manager Beta documents campaign-level country targeting and, in the United States, supported state, city, designated market area (DMA), and ZIP code targeting. See [Create Campaigns for ChatGPT](https://help.openai.com/en/articles/20001210-create-campaigns-for-chatgpt). This makes a ChatGPT-only geo experiment possible in principle: run the ChatGPT campaign in treatment DMAs and withhold it from matched controls. The design still requires adequate inventory, first-party outcomes by DMA, and verification of actual delivery. Current public reporting documentation describes campaign, ad-group, and ad exports but does not clearly document a geographic delivery dimension.
+
+**Measurement assessment:** Click-through measurement and a campaign-level ChatGPT geo test are viable in principle. Remaining gaps include geo-delivery verification, view-through impact, cross-device behavior, independent verification, brand lift, and user-level causal incrementality.
 
 ### Google AI Overviews and AI Mode
 
@@ -121,7 +123,7 @@ Consequently, a standard Google Ads export cannot answer the question, “What w
 
 Google continued testing ads, Direct Offers, and commerce formats in AI Mode during 2026. See [What Is Ahead for Commercial Experiences in 2026](https://blog.google/products/ads-commerce/digital-advertising-commerce-2026/).
 
-**Measurement assessment:** The largest opportunity is a credible quasi-experiment that estimates the effect of AI surfaces from blended Search data.
+**Measurement assessment:** A geo experiment can estimate the effect of a geographically varied Search or Performance Max campaign that is eligible for AI surfaces. It cannot isolate the AI Overview placement because that placement cannot be independently controlled or segmented. Until Google exposes such a control, “AI Overview lift” is not identifiable from standard advertiser data.
 
 ### Amazon Sponsored Prompts
 
@@ -131,7 +133,7 @@ Amazon's prompt report includes prompt text, associated ad, impressions, clicks,
 
 Amazon Marketing Cloud is also available to sponsored-ads advertisers for more advanced path and audience analysis. See [Amazon Marketing Cloud Availability](https://advertising.amazon.com/resources/whats-new/amazon-marketing-cloud-sponsored-ads).
 
-**Measurement assessment:** Amazon offers the strongest closed-loop measurement. Platform-attributed ROAS should still be calibrated with holdouts, new-to-brand metrics, and clean-room analysis.
+**Measurement assessment:** Amazon offers the strongest closed-loop reporting. Platform-attributed ROAS should still be calibrated with holdouts, new-to-brand metrics, and clean-room analysis. Public documentation does not currently establish independent DMA-level targeting for Sponsored Prompts, so a prompt-only geo experiment must not be promised without verification in a real account or written platform confirmation.
 
 ### Perplexity
 
@@ -173,7 +175,7 @@ This is the correct first product because every advanced model depends on trustw
 
 ### B. AI Surface Incrementality Lab
 
-Develop experiment tooling for ChatGPT holdouts, Google AI Overview or AI Mode quasi-experiments, and Amazon Prompt holdouts. Automate power analysis, geo matching, pre-trend validation, spillover checks, confidence intervals, and sensitivity analysis.
+Develop experiment tooling first for ChatGPT Ads DMA tests, where native AI campaigns have documented geographic targeting. Treat Google AI Overview placement as non-identifiable until Google exposes an independent placement control or segment. Gate Amazon Prompt experiments on verification of prompt-specific treatment controls in a real account. Automate power analysis, geo matching, pre-trend validation, spillover checks, confidence intervals, and sensitivity analysis.
 
 The defensible value is counterfactual measurement under limited platform visibility—not another dashboard.
 

@@ -33,6 +33,18 @@ Specify:
 | Store or market | Retail and local services | Operational contamination |
 | Page or content cluster | Earned AI visibility interventions | Platform-wide growth and crawl delay |
 
+### Control Must Exist Before Matching
+
+Geo matching does not create treatment variation. A geo experiment is valid only when the advertiser or platform can make the defined treatment eligible in treatment markets and ineligible, suppressed, or materially lower in controls—and actual delivery can be verified at that level.
+
+For AI advertising as of July 2026:
+
+- ChatGPT Ads documents supported U.S. state, city, DMA, and ZIP campaign targeting, so an AI-only geo test is possible in principle.
+- Google permits geography controls for underlying Search and Performance Max campaigns, but AI Overview placement cannot be independently targeted, excluded, or reported. The estimand must therefore cover the whole varied campaign, not “AI Overview lift.”
+- Amazon documents prompt-level reporting and pause controls for Sponsored Prompts, but public documentation does not establish independent DMA-level prompt targeting. Verify controls in a real account before proposing a prompt-only geo test.
+
+When geo control is unavailable, route to a platform randomized holdout, an independently pausable campaign switchback, a randomized rollout, or descriptive monitoring. Do not label an observational comparison between high- and low-exposure markets as a geo experiment.
+
 ## Step 3: Power Analysis
 
 Power analysis should use historical outcome variance, the number of available units, treatment allocation, expected effect, intra-unit correlation, and the realistic test duration.
@@ -46,6 +58,15 @@ Required output:
 - assumed variance and correlation;
 - required units and periods;
 - expected spend and opportunity cost.
+
+The experiment is decision-capable only if its MDE is no larger than the smallest outcome that would change the business decision. For a revenue hurdle, a useful planning approximation is:
+
+```text
+minimum meaningful incremental revenue
+    = incremental spend × decision iROAS threshold
+```
+
+If the expected interval will remain too wide to distinguish scale from stop, return `not yet powered` before launch.
 
 ## Step 4: Validate the Design Before Launch
 
